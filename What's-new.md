@@ -1,0 +1,10 @@
+## 0.4.1 (coming up next)
+* fixed the accidental breakage of use(str, version=..) and added tests to make sure it doesn't break again
+
+# 0.4.0
+* artifact matching should work now more reliably for all platforms
+* auto-installation of binary packages with .so libs should now work (still need to work on those that compile on site like sqlalchemy)
+* added lots of tests
+* added pyup.io and snyk security checks to make sure we don't accidentally compromise our users
+* added sourcery github bot to enforce code style in pull requests
+* unit tests and TDD suit are properly set up now to ensure steady progress without breaking stuff
