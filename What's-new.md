@@ -1,4 +1,7 @@
-## 0.4.1 (coming up next)
+## 0.4.2 (coming up next)
+* 
+
+## 0.4.1
 * fixed the accidental breakage of use(str, version=..) and added tests to make sure it doesn't break again
 
 # 0.4.0
