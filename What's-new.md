@@ -1,5 +1,5 @@
 ## 0.4.2 (coming up next)
-* 
+* boolean switches (auto_install etc) are no longer passed in as separate keyword args but as a single `modes=` keyword with use.auto_install etc. as boolean flags.
 
 ## 0.4.1
 * fixed the accidental breakage of use(str, version=..) and added tests to make sure it doesn't break again
