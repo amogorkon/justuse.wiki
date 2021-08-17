@@ -1,1 +1,1 @@
-<add documentation for the string-usecase>
+Add documentation for the string-usecase!
