@@ -1,3 +1,6 @@
+## 0.7.4
+*Sorry, there were issues with packaging/installation of the non-python files (templates for web messages) I didn't expect and I didn't think of making a pre-release. Just ignore these, nothing to see here.*
+
 ## 0.7.0 - ***!!! backwards incompatible !!!***
 ***We completely refactored and overhauled all of the code. Please `use.clean_slate()` if you're upgrading from a previous version.***
 Mass tests indicate that 1148 out of 1321 packages from the conda distribution can now be directly auto_installed without issues.
