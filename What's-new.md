@@ -1,3 +1,10 @@
+## 0.8.0
+***Breaking backwards compatibility to Python <3.10***
+With conda finally moving to 3.10 as default, we can also get rid of an ugly construct and replace it with a beautiful *pattern matching* pattern.
+
+Focusing on Python 3.11 now for various reasons. We can support 3.10, but don't expect help for anything lower (deprecated/broken APIs etc. make this a nasty affair).
+
+
 ## 0.7.4
 *Sorry, there were issues with packaging/installation of the non-python files (templates for web messages) I didn't expect and I didn't think of making a pre-release. Just ignore these, nothing to see here.*
 
